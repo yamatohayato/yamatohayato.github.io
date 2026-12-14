@@ -1,6 +1,14 @@
 ---
-title: Welcome to Quartz
+title: ソーシャルファームいすきあ
 ---
 
-This is a blank Quartz installation.
-See the [documentation](https://quartz.jzhao.xyz) for how to get started.
+# 山と街をつなぐ
+
+
+自然と人、人と人、過去と未来をつなぐ。
+
+奈良の山里から、農と暮らし、
+真菰を通じた活動をお届けします。
+
+ここは、ソーシャルファームいすきあの
+小さな情報発信の場所です。
